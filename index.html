@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Mountains+of+Christmas:wght@700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>¡Feliz Navidad, Jair! 🎄</title>
+</head>
+<body>
+    <!-- Guirnalda de luces navideñas -->
+    <ul class="christmas-lights" aria-hidden="true">
+        <li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li>
+    </ul>
+
+    <!-- Contenedor de nieve animada -->
+    <div id="snow-container" class="snow-container" aria-hidden="true"></div>
+
+    <main class="scene">
+        <h1>¡Feliz Navidad, Jair! <span class="tree-icon">🎄</span></h1>
+        <p id="hintText" class="hint">Toca el sello dorado para abrir el sobre ✨</p>
+
+        <div class="container">
+            <div class="envelope-wrapper">
+                <div class="envelope">
+                    <div class="letter">
+                        <button type="button" id="btnCerrarX" class="letter-close-x" aria-label="Guardar carta">×</button>
+                        <div class="text">
+                            <div class="letter-ornament">❄️ ✨ 🎄 ✨ ❄️</div>
+                            <strong class="saludo">Querido Jair,</strong>
+                            <p>
+                                Hoy quiero desearte una muy <strong>¡Feliz Navidad!</strong> 🎄✨
+                                Que esta noche y estas fiestas estén llenas de paz, alegría, buena comida
+                                y momentos increíbles junto a las personas que más quieres.
+                            </p>
+                            <p>
+                                Gracias por tu amistad, por las risas, las buenas pláticas y por todos los
+                                grandes momentos que hemos compartido. Personas como tú hacen que el año
+                                valga muchísimo más la pena.
+                            </p>
+                            <p>
+                                Te deseo que esta Navidad te regale mucha tranquilidad y felicidad, y que el
+                                próximo año venga cargado de salud, éxitos, metas cumplidas y muchísimas
+                                razones para sonreír.
+                            </p>
+                            <p class="despedida">
+                                <strong>¡Feliz Navidad, Jair!</strong> 🎅🎁<br>
+                                Un abrazo enorme,<br>
+                                <span class="firma">Con mucho cariño ✨</span>
+                            </p>
+                            <div class="letter-footer">
+                                <button type="button" id="btnCerrarCarta" class="btn-cerrar-carta">
+                                    Guardar carta y desbloquear sorpresa 🎁
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="seal" title="Abrir sobre" aria-label="Abrir sobre">❄️</div>
+                <div class="tap-right"></div>
+                <div class="tap-left"></div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button id="btnSorpresa" onclick="mostrarFoto()" class="btn-img">
+                Ver sorpresa 🎁
+            </button>
+        </div>
+    </main>
+
+    <!-- Modal con la foto sorpresa -->
+    <div id="modalFoto" class="modal" role="dialog" aria-modal="true" aria-label="Sorpresa navideña">
+        <div class="modal-card">
+            <button type="button" class="cerrar" onclick="cerrarFoto()" aria-label="Cerrar">×</button>
+            <img class="modal-contenido" id="imgCarta" src="imagen.jpeg" alt="Foto navideña con Jair">
+            <p class="modal-caption">¡Feliz Navidad, Jair! 🎄✨</p>
+        </div>
+    </div>
+
+    <div id="mensajeCarta" class="mensaje">
+        Primero abre el sobre, lee la carta y guárdala ✉️🎄
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
